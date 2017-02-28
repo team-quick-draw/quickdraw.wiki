@@ -11,15 +11,15 @@ npm is the Node.js Package Manager. It is a very slick and powerful package mana
 
 `npm install -g npm`
 
-# Search npm packages
+## Search npm packages
 Now that you have npm, you may want to search for packages to install. There's a website that you will want to register on called npm. Source the goodness here: [npm search site](https://www.npmjs.com/)
 
-# Unix Command Line Options
+# Unix Command Line Options for Windows
 Download and install [cygwin](https://cygwin.com/install.html)
 Download and install [CASH](http://www.makeuseof.com/tag/forget-cygwin-cash-brings-best-linux-windows/)
 
-## cash
-cash is a really cool unix command line interface that is written in javascript. It's cool. Just get it.
+## CASH
+CASH is a really cool unix command line interface that is written in javascript. It's cool. Just get it.
 
 `npm install cash -g`
 
