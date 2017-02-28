@@ -35,3 +35,14 @@ Javascript is so cool, it lets you decide how you want to handle assertions in y
 
 # mocha with chai Tutorial
 Did you really think I would leave you to fend for yourself? Head on over to this page to get a really nice tutorial to get you going on mocha and chai: [Getting Started With mocha and chai](https://semaphoreci.com/community/tutorials/getting-started-with-node-js-and-mocha)
+
+
+# grunt
+Grunt is a task-based command line build tool for JavaScript projects. Here's the idea: when working on a JavaScript project, there are a bunch of things you'll want to do regularly. Like what, you ask? Well, like concatenating given files, running JSHint on your code, running tests, or minifying your scripts. grunt helps automate these things. It is like gradle but for javascript.
+
+`npm install grunt`
+
+And here is some more information to get you going: [getting started with grunt](http://gruntjs.com/getting-started)
+
+
+# gradle
