@@ -46,3 +46,13 @@ And here is some more information to get you going: [getting started with grunt]
 
 
 # gradle
+
+## Git
+Download git from [https://git-scm.com/download/win](https://git-scm.com/download/win)
+
+## Unix Command Line Options
+Download and install [cygwin](https://cygwin.com/install.html)
+Download and install [CASH](http://www.makeuseof.com/tag/forget-cygwin-cash-brings-best-linux-windows/)
+
+
+***
